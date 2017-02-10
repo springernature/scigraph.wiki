@@ -2,7 +2,7 @@
 
 ### Core Ontology
 
-This dataset contains the main model encoding the semantics of Springer Nature SciGraph data. It is implemented as an [OWL 2](https://www.w3.org/TR/2012/REC-owl2-overview-20121211/) ontology, and consists of approximately 40 classes and 180 properties. The ontology lives within its own SciGraph namespace (`http://www.springernature.com/scigraph/ontologies/core/`, prefix `sg:`). Conceptually this work is a logical extension of the previous [nature.com core ontology](http://www.nature.com/ontologies/models/core/) and supersedes that.
+This dataset contains the main model encoding the semantics of Springer Nature SciGraph data. It is implemented as an [OWL 2](https://www.w3.org/TR/owl2-overview/) ontology, and consists of approximately 40 classes and 180 properties. The ontology lives within its own SciGraph namespace (`http://www.springernature.com/scigraph/ontologies/core/`, prefix `sg:`). Conceptually this work is a logical extension of the previous [nature.com core ontology](http://www.nature.com/ontologies/models/core/) and supersedes that.
 
 Note that this version does not currently include mappings to external models. Such mappings will be released shortly.
 
