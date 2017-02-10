@@ -31,16 +31,16 @@ Files are compressed using [bzip2](http://www.bzip.org/).
 
 | Dataset | Partition | N-Quads | Turtle |
 | --- | --- | --- | --- |
-| Core Ontology | – |springernature-scigraph-ontologies-core.nq | |
+| Core Ontology | – |springernature-scigraph-ontologies-core.nq | springernature-scigraph-ontologies-core.ttl |
 | . | | | |
-| Articles | Articles – 2012 | springernature-scigraph-articles-2012.nq | |
-| | Articles – 2013 | springernature-scigraph-articles-2013.nq | |
-| | Articles – 2014 | springernature-scigraph-articles-2014.nq | |
-| | Articles – 2015 | springernature-scigraph-articles-2015.nq | |
-| | Articles – 2016 | springernature-scigraph-articles-2016.nq | |
-| Grants | – | springernature-scigraph-grants.nq | |
-| Journals | – | springernature-scigraph-journals.nq | |
-| Subjects | – | springernature-scigraph-subjects.nq | |
+| Articles | Articles – 2012 | springernature-scigraph-articles-2012.nq | springernature-scigraph-articles-2012.ttl |
+| | Articles – 2013 | springernature-scigraph-articles-2013.nq | springernature-scigraph-articles-2013.ttl |
+| | Articles – 2014 | springernature-scigraph-articles-2014.nq | springernature-scigraph-articles-2014.ttl |
+| | Articles – 2015 | springernature-scigraph-articles-2015.nq | springernature-scigraph-articles-2015.ttl |
+| | Articles – 2016 | springernature-scigraph-articles-2016.nq | springernature-scigraph-articles-2016.ttl |
+| Grants | – | springernature-scigraph-grants.nq | springernature-scigraph-grants.ttl  |
+| Journals | – | springernature-scigraph-journals.nq | springernature-scigraph-journals.ttl |
+| Subjects | – | springernature-scigraph-subjects.nq | springernature-scigraph-subjects.ttl |
 
 # Description
 
