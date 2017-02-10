@@ -1,5 +1,3 @@
-> WORKING DRAFT
-
 # Datasets
 
 ### Core Ontology
