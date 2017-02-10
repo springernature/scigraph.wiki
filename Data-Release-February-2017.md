@@ -29,9 +29,9 @@ Download files are maintained in a dated folder, 2017-02-15/.
 
 Files are compressed using [bzip2](http://www.bzip.org/).
 
-| Dataset | Partition | N-Quads | Turtle |
+| Dataset | Partition | N-Quads | JSON-LD |
 | --- | --- | --- | --- |
-| Core Ontology | – |springernature-scigraph-ontologies-core.nq | springernature-scigraph-ontologies-core.ttl |
+| Core Ontology | – |2017-02-15/springernature-scigraph-2017-02-15-ontologies-core.nq.bz2 | 2017-02-15/springernature-scigraph-2017-02-15-ontologies-core.jsonld.bz2
 | . | | | |
 | Articles | Articles – 2012 | springernature-scigraph-articles-2012.nq | springernature-scigraph-articles-2012.ttl |
 | | Articles – 2013 | springernature-scigraph-articles-2013.nq | springernature-scigraph-articles-2013.ttl |
