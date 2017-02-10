@@ -1,0 +1,255 @@
+> WORKING DRAFT
+
+# Datasets
+
+### Core Ontology
+
+This dataset contains the main model encoding the semantics of Springer Nature SciGraph data. It is implemented as an [OWL 2](https://www.w3.org/TR/2012/REC-owl2-overview-20121211/) ontology, and consists of approximately 40 classes and 180 properties. The ontology lives within its own SciGraph namespace (`http://www.springernature.com/scigraph/ontologies/core/`, prefix `sg:`). Conceptually this work is a logical extension of the previous [nature.com core ontology](http://www.nature.com/ontologies/models/core/) and supersedes that.
+
+Note that this version does not currently include mappings to external models. Such mappings will be released shortly.
+
+### Articles
+
+This dataset provides bibliographic metadata for the complete set of Springer Nature journal articles for the past five years (2012-1016). Included also are abstracts, information about authors and affiliations (as strings). Within this dataset there are links to the Scigraph subjects dataset (see below) and to [ANZSRC Field of Research](http://www.abs.gov.au/ausstats/abs@.nsf/0/4AE1B46AE2048A28CA25741800044242?opendocument) codes. Furthermore in some cases affiliation strings have been disambiguated with [GRID](https://www.grid.ac/) identifiers.
+
+### Grants
+
+This dataset provides metadata about research grants (including abstracts) linked to Springer Nature articles. Research grants are categorized using [ANZSRC Field of Research](http://www.abs.gov.au/ausstats/abs@.nsf/0/4AE1B46AE2048A28CA25741800044242?opendocument) codes. Funding and recipient organizations are also marked with [GRID](https://www.grid.ac/) identifiers.
+
+### Journals
+
+This dataset provides metadata about the complete set of Springer Nature journals. Note that our model, similarly to [BIBFRAME](https://www.loc.gov/bibframe/), maintains a fundamental distinction between product level journal info (as expressed by ISSNs) and journal brand level (the more abstract work). 
+
+### Subjects
+
+This dataset provides our custom-built categorization of scholarly subject areas. It includes subject terms of varying levels of specificity such as Biological sciences (top level), Cancer (level 2), or B-2 cells (level 7). In total there are more than 2500 subject terms, organized into a polyhierarchical tree using the [SKOS](https://www.w3.org/2004/02/skos/) vocabulary. Note that in this release only articles published on nature.com are indexed with these subjects.
+
+
+# Downloads
+
+| Dataset | 	Partition | 	N-Quads | JSON-LD |
+| --- | --- | --- | --- |
+| Ontology | | | |
+| . | | | |
+| Articles | Articles – 2012 | springernature-scigraph-articles-2012.nq | |
+| | Articles – 2013 | springernature-scigraph-articles-2013.nq | |
+| | Articles – 2014 | springernature-scigraph-articles-2014.nq | |
+| | Articles – 2015 | springernature-scigraph-articles-2015.nq | |
+| | Articles – 2016 | springernature-scigraph-articles-2016.nq | |
+| Grants | | springernature-scigraph-grants.nq | |
+| Journals | | springernature-scigraph-journals.nq | |
+| Subjects | | springernature-scigraph-subjects.nq | |
+
+# Description
+
+<a name="Top">
+Some text ...
+
+* [Affiliation](#Affiliation)
+* [Article](#Article)
+* [Contribution](#Contribution)
+* [Grant](#Grant)
+* [Journal](#Journal)
+* [JournalBrand](#JournalBrand)
+* [Subject](#Subject)
+
+---
+
+### [:top:](#Top) <a name="Affiliation"></a>Affiliation
+
+| Field | 	Property | 	Datatype | Example |
+| --- | --- | --- | --- |
+| _(Type)_ | 	rdf:type	 | sg:Affiliation | 	sg:Affiliation |
+| _(ID)_	 | sg:scigraphId	 | xsd:string	 | "ee0bc4b9b663c28602d16fed10b8c867" |
+| .					 | | | |
+| _**Name**_	 | | | |
+| Name | 	sg:publishedName | xsd:string	 | "Org Name"	 |
+| Order | 	sg:order | xsd:integer	 | 1	 |
+| . | | | |
+| _**Organization**_	 | | | |
+| Organization | 	sg:hasOrganization | 	rdfs:Resource	 | <http://www.grid.ac/...>	 |
+
+---
+
+### [:top:](#Top) <a name="Article"></a>Article
+
+| Field | 	Property | 	Datatype | Example |
+| --- | --- | --- | --- |
+| _(Type)_ | 	rdf:type	 | sg:Article | 	sg:Article |  
+| _(ID)_ | 	sg:scigraphId	 | xsd:string | 	"8ba89261543322df04dfe9aa9cf0b2dc" | 
+| .					 | | | |
+| _**Identity**_	 | | | |
+| DOI	 | sg:doi | 	xsd:string	 | "10.1038/npjschz.2014.6" |
+| DOI Link	 | sg:doiLink | 	rdfs:Resource	 | <http://dx.doi.org/...> |
+| .					 | | | |
+| _**Label**_	 | | | |
+| Language (Original)	 | sg:language | 	xsd:string	 | "English" |
+| Title	 | sg:title | 	xsd:string	 | "Title ..." |
+| Abstract | 	sg:abstract | xsd:string	 | "Description ..."  |
+| Title (Translated)	 | sg:titleTranslated | 	rdf:langString	 | "Title ..."@en |
+| Abstract (Translated) | 	sg:abstractTranslated | rdf:langString	 | "Description ..."@en  |
+| .					 | | | |
+| _**Contributor**_	 | | | |
+| Contributor | sg:hasContribution | 	sg:Contribution | contributions:... |
+| .					 | | | |
+| _**Publisher**_	 | | | |
+| Year | sg:publicationYear | 	xsd:gYear| "2014"^^	xsd:gYear |
+| Year Month | sg:publicationYearMonth | 	xsd:gYearMonth | "2014-07"^^	xsd:gYearMonth |
+| Date | sg:publicationDate | 	xsd:date | "2014-07-21"^^xsd:date |
+| Webpage	 | sg:webpage | 	rdfs:Resource	 | <http://...> | 
+| .					 | | | |
+| _**Description**_	 | | | |
+| FOR Code | sg:hasFieldOfResearchCode | 	rdfs:Resource	 | <http://purl.org/au-research/vocabulary/anzsrc-for/...> | 
+| Subject | sg:hasSubject | 	sg:Subject | subjects:... |
+| .					 | | | |
+| _**Source**_	 | | | |
+| Journal | sg:hasJournal| 	sg:Journal | journals:... |
+| Volume | sg:volume | 	xsd:string | "12" |
+| Issue | sg:issue | 	xsd:string | "134" |
+
+---
+
+### [:top:](#Top) <a name="Contribution"></a>Contribution
+
+| Field | 	Property | 	Datatype | Example |
+| --- | --- | --- | --- |
+| _(Type)_ | 	rdf:type	 | sg:Contribution | 	sg:Contribution |
+| _(ID)_	 | sg:scigraphId	 | xsd:string	 | "98b6a65500b47022e1f5a8b1b9d6cc68" |
+| .					 | | | |
+| _**Name**_	 | | | |
+| Family Name | 	sg:publishedFamilyName | xsd:string	 | "Family Name"	 |
+| Given Name | 	sg:publishedGivenName | xsd:string	 | "Given Name"	 |
+| Name | 	sg:publishedName | xsd:string	 | "Full Name"	 |
+| .					 | | | |
+| _**Other**_	 | | | |
+| Corresponding? | 	sg:isCorresponding | xsd:boolean | true	 |
+| Order | 	sg:order | xsd:integer	 | 1	 |
+| Role | 	sg:role | xsd:string	 | "editor"	 |
+| .					 | | | |
+| _**Affiliation**_	 | | | |
+| Affiliation | 	sg:hasAffiliation | sg:Affiliation | affiliations:...  |
+
+---
+
+### [:top:](#Top) <a name="Grant"></a>Grant
+
+| Field | 	Property | 	Datatype | Example | 
+| --- | --- | --- | --- |
+| _(Type)_ | 	rdf:type	 | sg:Grant | 	sg:Grant |
+| _(ID)_	 | sg:scigraphId	 | xsd:string	 | "81dc9bdb52d04dc20036dbd8313ed055" | 
+| .					 | | | |
+| _**Label**_	 | | | |
+| Language (Original)	 | sg:language | 	xsd:string	 | "English" |
+| Title	 | sg:title | 	xsd:string	 | "Title ..." |
+| Abstract | 	sg:abstract | xsd:string	 | "Description ..."  |
+| Title (Translated)	 | sg:titleTranslated | 	rdf:langString	 | "Title ..."@en |
+| Abstract (Translated) | 	sg:abstractTranslated | rdf:langString	 | "Description ..."@en  |
+| .					 | | | |
+| _**Contributor**_	 | | | |
+| PI | sg:hasContribution | sg:Contribution	 | contributors:... |
+| .					 | | | |
+| _**Funder**_	 | | | |
+| Funding Amount | 	sg:fundingAmount	 | xsd:decimal	 | 13021970.0 | 
+| Funding Currency | 	sg:fundingCurrency	 | xsd:string	 | "USD"	 | 
+| Funder | 	sg:hasFundingOrganization | rdfs:Resource	 | <http://grid.ac/...>	 |
+| Recipient | sg:hasRecipientOrganization | rdfs:Resource | <http://grid.ac/...>	 | 
+| Start Year | 	sg:startYear	 | xsd:gYear	 | "2007"^^xsd:gYear |
+| End Year | 	sg:endYear	 | xsd:gYear	 | "2014"^^xsd:gYear | 
+| License | sg:license | 	xsd:string | "..." |
+| Web Page | 	sg:webpage | rdfs:Resource	 | <http://...>	 |
+| . | 		|	 | |	
+| _**Description**_	 | | | |
+| FOR Code | 	sg:hasFieldOfResearchCode | rdfs:Resource	 | <http://purl.org/au-research/...> | 
+| . | 		|	 | |	
+| _**Publication**_	 | | | |
+| Publication | sg:hasFundedPublication | sg:Article	 | articles:... |
+
+---
+
+### [:top:](#Top) <a name="Journal"></a>Journal
+
+| Field | 	Property | 	Datatype | Example |
+| --- | --- | --- | --- |
+| _(Type)_ | 	rdf:type	 | sg:Journal | 	sg:Journal |
+| _(ID)_ | 	sg:scigraphId	 | xsd:string | 	"d41d8cd98f00b204e9800998ecf8427e" |
+| .					 | | | |
+| _**Identity**_	 | | | |
+| ISSN	 | sg:issn | 		xsd:string	 | "1234-5678" |
+| DOI	 | sg:doi | 		xsd:string	 | "10.1234/..."|
+| .					 | | | |
+| _**Journal Brand**_	 | | | |
+| Journal Brand | sg:hasJournalBrand | 	sg:JournalBrand	 | journal-brands:... |
+| .					 | | | |
+| _**Format**_	 | | | |
+| Medium	 | sg:medium | 		xsd:string	 | "Electronic" |
+| .					 | | | |
+| _**Access**_	 | | | |
+| Active?	 | sg:isActivePublication | 		xsd:boolean	 | true |
+| .					 | | | |
+| _**History**_	 | | | |
+| Historical?	 | sg:isHistoricalJournal | 		xsd:boolean	 | true |
+
+---
+
+### [:top:](#Top) <a name="JournalBrand"></a>JournalBrand
+
+| Field | 	Property | 	Datatype | Example |
+| --- | --- | --- | --- |
+| _(Type)_ | 	rdf:type	 | sg:JournalBrand | 	sg:JournalBrand |
+| _(ID)_ | 	sg:scigraphId	 | xsd:string | 	"d41d8cd98f00b204e9800998ecf8427e" |
+| .					 | | | |
+| _**Label**_	 | | | |
+| Language	 | sg:language | 	xsd:string	 | "English" |
+| Title	 | sg:title | 	xsd:	string	 | "Title" |
+| Short Title | sg:shortTitle | 		xsd:string	 | "Short Title" |
+| Subtitle | sg:subtitle | 	xsd:	string	 | "Subtitle" |
+| .					 | | | |
+| _**Publisher**_	 | | | |
+| Imprint	 | sg:imprint | 	xsd:	string	 | "Imprint" |
+| Publisher	 | sg:publisher | 		xsd:string	 | "Publisher" |
+| Homepage	 | sg:webpage | 	rdfs:Resource	 | <http://...> |
+| Copyright	 | sg:copyrightHolder | 		xsd:string	 | "..." |
+| .					 | | | |
+| _**Coverage**_	 | | | |
+| Title Added Year | sg:titleAddedYear | xsd:gYear | "2005"^^xsd:gYear |
+| Start Year | sg:startYear | xsd:gYear | "1981"^^xsd:gYear |
+| End Year | sg:endYear | xsd:gYear | "1996"^^xsd:gYear |
+| Start Volume | sg:volumeStart | xsd:string | "1" |
+| End Volume | sg:volumeEnd | xsd:string | "43" |
+| Total Volumes | sg:volumeCount | xsd:integer | 43 |
+| .					 | | | |
+| _**Access**_	 | | | |
+| OpenAccess	 | sg:openAccess | xsd:	string	 | "Fully Open Access" |
+
+---
+
+### [:top:](#Top) <a name="Subject"></a>Subject
+
+| Field | 	Property* | 	Datatype | Example | 
+| --- | --- | --- | --- |
+| _(Type)_ | 	rdf:type	 | 	sg:Subject | 	sg:Subject |
+|  _(Type)_ | 	rdf:type	 | skos:Concept | 	skos:Concept |
+| _(ID)_ | sg:id	 | xsd:string	 | "biological-sciences" |
+| .					 | | | |
+| Related | sg:related | 	sg:Subject	 | subjects:... |
+| Replaced By | sg:replacedBy | 	sg:Subject	 | subjects:...  |
+| Replaces | sg:replaces | 	sg:Subject	 | subjects:...  |
+| Webpage | sg:webpage | 	rdfs:Resource	 | <http://...>  |
+| . |  | 	 |  |
+| . |  | 	 |  |
+| _**Label**_	 | | | |
+| Label | rdfs:label | 	xsd:string	 | "..." |
+| Alt Label | skos:altLabel | 	rdf:langString	 | "..."@en |
+| Definition | skos:definition | 	rdf:langString	 | "..."@en |
+| Pref Label | skos:prefLabel | 	rdf:langString	 | "..."@en |
+| . |  | 	 |  |
+| _**Structure**_	 | | | |
+| Broader | skos:broader | 	skos:Concept	 | <http://...>  |
+| In Scheme | skos:inScheme | skos:ConceptScheme	 | <http://...>  |
+| Narrower | skos:narrower | 	skos:Concept	 | <http://...>  |
+| Top Concept Of | skos:topConceptOf | 	skos:ConceptScheme	 | <http://...>  |
+| . |  | 	 |  |
+| _**Note**_	 | | | |
+| Note | skos:note | 		xsd:string	 | "..." |
+
+---
