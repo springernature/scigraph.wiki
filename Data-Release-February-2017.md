@@ -25,18 +25,22 @@ This dataset provides our custom-built categorization of scholarly subject areas
 
 # Downloads
 
-| Dataset | 	Partition | 	N-Quads | Turtle |
+Download files are maintained in a dated folder, 2017-02-15/.
+
+Files are compressed using [bzip2](http://www.bzip.org/).
+
+| Dataset | Partition | N-Quads | Turtle |
 | --- | --- | --- | --- |
-| Core Ontology | – | 2017-02-15/springernature-scigraph-ontologies-core.nq | |
+| Core Ontology | – |springernature-scigraph-ontologies-core.nq | |
 | . | | | |
-| Articles | Articles – 2012 | 2017-02-15/springernature-scigraph-articles-2012.nq | |
-| | Articles – 2013 | 2017-02-15/springernature-scigraph-articles-2013.nq | |
-| | Articles – 2014 | 2017-02-15/springernature-scigraph-articles-2014.nq | |
-| | Articles – 2015 | 2017-02-15/springernature-scigraph-articles-2015.nq | |
-| | Articles – 2016 | 2017-02-15/springernature-scigraph-articles-2016.nq | |
-| Grants | – | 2017-02-15/springernature-scigraph-grants.nq | |
-| Journals | – | 2017-02-15/springernature-scigraph-journals.nq | |
-| Subjects | – | 2017-02-15/springernature-scigraph-subjects.nq | |
+| Articles | Articles – 2012 | springernature-scigraph-articles-2012.nq | |
+| | Articles – 2013 | springernature-scigraph-articles-2013.nq | |
+| | Articles – 2014 | springernature-scigraph-articles-2014.nq | |
+| | Articles – 2015 | springernature-scigraph-articles-2015.nq | |
+| | Articles – 2016 | springernature-scigraph-articles-2016.nq | |
+| Grants | – | springernature-scigraph-grants.nq | |
+| Journals | – | springernature-scigraph-journals.nq | |
+| Subjects | – | springernature-scigraph-subjects.nq | |
 
 # Description
 
