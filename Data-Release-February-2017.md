@@ -27,16 +27,16 @@ This dataset provides our custom-built categorization of scholarly subject areas
 
 | Dataset | 	Partition | 	N-Quads | JSON-LD |
 | --- | --- | --- | --- |
-| Core Ontology | | | |
+| Core Ontology | – | | |
 | . | | | |
 | Articles | Articles – 2012 | springernature-scigraph-articles-2012.nq | |
 | | Articles – 2013 | springernature-scigraph-articles-2013.nq | |
 | | Articles – 2014 | springernature-scigraph-articles-2014.nq | |
 | | Articles – 2015 | springernature-scigraph-articles-2015.nq | |
 | | Articles – 2016 | springernature-scigraph-articles-2016.nq | |
-| Grants | | springernature-scigraph-grants.nq | |
-| Journals | | springernature-scigraph-journals.nq | |
-| Subjects | | springernature-scigraph-subjects.nq | |
+| Grants | – | springernature-scigraph-grants.nq | |
+| Journals | – | springernature-scigraph-journals.nq | |
+| Subjects | – | springernature-scigraph-subjects.nq | |
 
 # Description
 
