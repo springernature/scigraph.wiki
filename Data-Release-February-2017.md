@@ -27,7 +27,7 @@ This dataset provides our custom-built categorization of scholarly subject areas
 
 | Dataset | 	Partition | 	N-Quads | JSON-LD |
 | --- | --- | --- | --- |
-| Ontology | | | |
+| Core Ontology | | | |
 | . | | | |
 | Articles | Articles – 2012 | springernature-scigraph-articles-2012.nq | |
 | | Articles – 2013 | springernature-scigraph-articles-2013.nq | |
