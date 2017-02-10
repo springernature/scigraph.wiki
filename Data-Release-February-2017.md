@@ -247,8 +247,8 @@ Some text ...
 | . |  | 	 |  |
 | _**Structure**_	 | | | |
 | Broader | skos:broader | 	skos:Concept	 | <http://...>  |
-| In Scheme | skos:inScheme | skos:ConceptScheme	 | <http://...>  |
 | Narrower | skos:narrower | 	skos:Concept	 | <http://...>  |
+| In Scheme | skos:inScheme | skos:ConceptScheme	 | <http://...>  |
 | Top Concept Of | skos:topConceptOf | 	skos:ConceptScheme	 | <http://...>  |
 | . |  | 	 |  |
 | _**Note**_	 | | | |
