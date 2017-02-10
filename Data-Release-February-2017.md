@@ -230,7 +230,7 @@ Some text ...
 | Field | 	Property* | 	Datatype | Example | 
 | --- | --- | --- | --- |
 | _(Type)_ | 	rdf:type	 | 	sg:Subject | 	sg:Subject |
-|  _(Type)_ | 	rdf:type	 | skos:Concept | 	skos:Concept |
+| | 	rdf:type	 | skos:Concept | 	skos:Concept |
 | _(ID)_ | sg:id	 | xsd:string	 | "biological-sciences" |
 | .					 | | | |
 | Related | sg:related | 	sg:Subject	 | subjects:... |
