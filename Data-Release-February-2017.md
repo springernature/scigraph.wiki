@@ -246,10 +246,10 @@ Some text ...
 | Pref Label | skos:prefLabel | 	rdf:langString	 | "..."@en |
 | . |  | 	 |  |
 | _**Structure**_	 | | | |
-| Broader | skos:broader | 	skos:Concept	 | <http://...>  |
-| Narrower | skos:narrower | 	skos:Concept	 | <http://...>  |
-| In Scheme | skos:inScheme | skos:ConceptScheme	 | <http://...>  |
-| Top Concept Of | skos:topConceptOf | 	skos:ConceptScheme	 | <http://...>  |
+| Broader | skos:broader | 	skos:Concept	 | subjects:...  |
+| Narrower | skos:narrower | 	skos:Concept	 | subjects:...  |
+| In Scheme | skos:inScheme | skos:ConceptScheme	 | subjects:  |
+| Top Concept Of | skos:topConceptOf | 	skos:ConceptScheme	 | subjects: |
 | . |  | 	 |  |
 | _**Note**_	 | | | |
 | Note | skos:note | 		xsd:string	 | "..." |
