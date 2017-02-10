@@ -236,7 +236,7 @@ Some text ...
 | Related | sg:related | 	sg:Subject	 | subjects:... |
 | Replaced By | sg:replacedBy | 	sg:Subject	 | subjects:...  |
 | Replaces | sg:replaces | 	sg:Subject	 | subjects:...  |
-| Webpage | sg:webpage | 	rdfs:Resource	 | <http://...>  |
+| Webpage | sg:webpage | 	rdfs:Resource	 | <http://www.nature.com/subjects/...>  |
 | . |  | 	 |  |
 | . |  | 	 |  |
 | _**Label**_	 | | | |
