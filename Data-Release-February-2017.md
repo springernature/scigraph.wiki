@@ -33,7 +33,7 @@ Files are compressed using [bzip2](http://www.bzip.org/).
 | --- | --- | --- | --- |
 | Core Ontology | – |2017-02-15/springernature-scigraph-2017-02-15-ontologies-core.nq.bz2 | 2017-02-15/springernature-scigraph-2017-02-15-ontologies-core.jsonld.bz2
 | . | | | |
-| Articles | Articles – 2012 | springernature-scigraph-articles-2012-export-2017-02-15.nq | springernature-scigraph-articles-2012.ttl |
+| Articles | Articles – 2012 | springernature-scigraph-articles-2012--export-2017-02-15.nq | springernature-scigraph-articles-2012.ttl |
 | | Articles – 2013 | springernature-scigraph-articles-2013.nq | springernature-scigraph-articles-2013.ttl |
 | | Articles – 2014 | springernature-scigraph-articles-2014.nq | springernature-scigraph-articles-2014.ttl |
 | | Articles – 2015 | springernature-scigraph-articles-2015.nq | springernature-scigraph-articles-2015.ttl |
