@@ -1,8 +1,8 @@
 # Datasets
 
-### Core Ontology
+### Ontologies
 
-This dataset contains the main model encoding the semantics of [Springer Nature SciGraph](http://www.springernature.com/scigraph) data. It is implemented as an [OWL 2](https://www.w3.org/TR/owl2-overview/) ontology, with a DL expressivity [ALHIF(D)](http://en.wikipedia.org/wiki/Description_logic#Naming_convention), and consists of 45 classes and 211 properties. The ontology lives within its own SciGraph namespace (`http://www.springernature.com/scigraph/ontologies/core/`, prefix `sg:`). Conceptually this work is a logical extension of the previous [nature.com core ontology](http://www.nature.com/ontologies/models/core/) and supersedes that.
+This dataset contains the Springer Nature SciGraph Core Ontology which is the main model encoding the semantics of [Springer Nature SciGraph](http://www.springernature.com/scigraph) data. It is implemented as an [OWL 2](https://www.w3.org/TR/owl2-overview/) ontology, with a DL expressivity [ALHIF(D)](http://en.wikipedia.org/wiki/Description_logic#Naming_convention), and consists of 45 classes and 211 properties. The ontology lives within its own SciGraph namespace (`http://www.springernature.com/scigraph/ontologies/core/`, prefix `sg:`). Conceptually this work is a logical extension of the previous [nature.com core ontology](http://www.nature.com/ontologies/models/core/) and supersedes that.
 
 Note that this version does not currently include mappings to external models. Such mappings will be released shortly.
 
