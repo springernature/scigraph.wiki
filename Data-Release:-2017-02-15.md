@@ -29,18 +29,18 @@ Download files are maintained in a dated folder, 2017-02-15/.
 
 Files are compressed using [bzip2](http://www.bzip.org/).
 
-| Dataset | Partition | N-Quads | JSON-LD |
-| --- | --- | --- | --- |
-| Core Ontology | – |2017-02-15/springernature-scigraph-2017-02-15-ontologies-core.nq.bz2 | 2017-02-15/springernature-scigraph-2017-02-15-ontologies-core.jsonld.bz2
-| . | | | |
-| Articles | Articles – 2012 | springernature-scigraph-2012-articles.2017-02-15.nq | springernature-scigraph-articles-2012.ttl |
-| | Articles – 2013 | springernature-scigraph-articles-2013.nq | springernature-scigraph-articles-2013.ttl |
-| | Articles – 2014 | springernature-scigraph-articles-2014.nq | springernature-scigraph-articles-2014.ttl |
-| | Articles – 2015 | springernature-scigraph-articles-2015.nq | springernature-scigraph-articles-2015.ttl |
-| | Articles – 2016 | springernature-scigraph-articles-2016.nq | springernature-scigraph-articles-2016.ttl |
-| Grants | – | springernature-scigraph-grants.nq | springernature-scigraph-grants.ttl  |
-| Journals | – | springernature-scigraph-journals.nq | springernature-scigraph-journals.ttl |
-| Subjects | – | springernature-scigraph-subjects.nq | springernature-scigraph-subjects.ttl |
+| Dataset | Description | Triples | File size | Links |
+| --- | --- | ---: | ---: | --- |
+| Ontologies | &mdash; | 1,401 | 12K (245K) | [springernature-scigraph-ontologies.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-ontologies.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-ontologies.2017-02-15.nt.bz2.md5) | 
+| Grants | &mdash; | ? | ? | [springernature-scigraph-grants.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-grants.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-grants.2017-02-15.nt.bz2.md5) |
+| Subjects | &mdash; | 37,777 | 420K (6.4M) | [springernature-scigraph-subjects.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-subjects.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-subjects.2017-02-15.nt.bz2.md5) |
+| Journals | &mdash; | 94,693 | 2.0M (18M) | [springernature-scigraph-journals.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-journals.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-journals.2017-02-15.nt.bz2.md5) |
+| Articles | 2012 | 26,399,143 | 636M (5.5G) | [springernature-scigraph-2012-articles.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2012-articles.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2012-articles.2017-02-15.nt.bz2.md5) |
+| Articles | 2013 | 29,157,570 | 688M (6.0G) | [springernature-scigraph-2013-articles.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2013-articles.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2013-articles.2017-02-15.nt.bz2.md5) |
+| Articles | 2014 | 31,660,946 | 758M (6.5G) | [springernature-scigraph-2014-articles.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2014-articles.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2014-articles.2017-02-15.nt.bz2.md5) |
+| Articles | 2015 | 32,147,098 | 766M (6.6G) | [springernature-scigraph-2015-articles.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2015-articles.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2015-articles.2017-02-15.nt.bz2.md5) |
+| Articles | 2016 | 34,511,256 | 828M (7.1G) | [springernature-scigraph-2016-articles.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2016-articles.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2016-articles.2017-02-15.nt.bz2.md5) |
+| _Total_ | &mdash; | ? | ? | &mdash; |
 
 # Description
 
