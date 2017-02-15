@@ -22,12 +22,7 @@ This dataset provides metadata about the complete set of Springer Nature journal
 
 This dataset provides our custom-built categorization of scholarly subject areas. It includes subject terms of varying levels of specificity such as _Biological sciences_ (top level), _Cancer_ (level 2), or _B-2 cells_ (level 7). In total there are more than 2500 subject terms, organized into a polyhierarchical tree using the [SKOS](https://www.w3.org/2004/02/skos/) vocabulary. Note that in this release only articles published on nature.com are indexed with these subjects.
 
-
 # Downloads
-
-Download files are maintained in a dated folder, 2017-02-15/.
-
-Files are compressed using [bzip2](http://www.bzip.org/).
 
 | Dataset | Description | Triples | File size | Links |
 | --- | --- | ---: | ---: | --- |
@@ -41,6 +36,8 @@ Files are compressed using [bzip2](http://www.bzip.org/).
 | Articles | 2015 | 32,147,098 | 766M (6.6G) | [springernature-scigraph-2015-articles.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2015-articles.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2015-articles.2017-02-15.nt.bz2.md5) |
 | Articles | 2016 | 34,511,256 | 828M (7.1G) | [springernature-scigraph-2016-articles.2017-02-15.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2016-articles.2017-02-15.nt.bz2) \| [md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2016-articles.2017-02-15.nt.bz2.md5) |
 | _Total_ | &mdash; | ? | ? | &mdash; |
+
+Files are compressed using [bzip2](http://www.bzip.org/).
 
 # Description
 
