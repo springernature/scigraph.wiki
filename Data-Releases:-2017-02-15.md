@@ -45,7 +45,7 @@ Files are compressed using [bzip2](http://www.bzip.org/).
 # Description
 
 <a name="Top">
-Some text ...
+Models for the main classes in the datasets are described below.
 
 * [Affiliation](#Affiliation)
 * [Article](#Article)
