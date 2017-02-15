@@ -20,7 +20,7 @@ This dataset provides metadata about the complete set of Springer Nature journal
 
 ### Subjects
 
-This dataset provides our custom-built categorization of scholarly subject areas. It includes subject terms of varying levels of specificity such as Biological sciences (top level), Cancer (level 2), or B-2 cells (level 7). In total there are more than 2500 subject terms, organized into a polyhierarchical tree using the [SKOS](https://www.w3.org/2004/02/skos/) vocabulary. Note that in this release only articles published on nature.com are indexed with these subjects.
+This dataset provides our custom-built categorization of scholarly subject areas. It includes subject terms of varying levels of specificity such as _Biological sciences_ (top level), _Cancer_ (level 2), or _B-2 cells_ (level 7). In total there are more than 2500 subject terms, organized into a polyhierarchical tree using the [SKOS](https://www.w3.org/2004/02/skos/) vocabulary. Note that in this release only articles published on nature.com are indexed with these subjects.
 
 
 # Downloads
