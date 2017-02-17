@@ -1,3 +1,7 @@
+# Data Release
+
+![scigraph-public-release-2017-02-15](images/scigraph-public-release-2017-02-15.png)
+
 # Datasets
 
 ### Ontologies
