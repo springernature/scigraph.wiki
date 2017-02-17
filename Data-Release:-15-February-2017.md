@@ -1,6 +1,6 @@
 # Data Release
 
-![scigraph-public-release-2017-02-15](images/scigraph-public-release-2017-02-15.png)
+![scigraph-public-release-2017-02-15](images/scigraph-public-release-2017-02-15-latest.png)
 
 # Datasets
 
