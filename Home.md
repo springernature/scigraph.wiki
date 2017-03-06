@@ -8,12 +8,20 @@ Welcome to the [Springer Nature SciGraph](http://www.springernature.com/scigraph
 
 ## Table of Contents
 
+* [Getting Started](#getting-started)
 * [Downloads](#downloads)
 * [Datasets at a Glance](#datasets-at-a-glance)
 * [Classes and Properties](#classes-and-properties)
 
-## Downloads
+## Getting Started
 
+The [Downloads](#downloads) section contains a number of [N-Triples](https://en.wikipedia.org/wiki/N-Triples) files that are meant to be loaded into a [triplestore](https://en.wikipedia.org/wiki/Triplestore). In order to make full use of them we recommend to also load the following datasets into the triplestore:
+
+* [ANZSRC FOR ontology](https://vocabs.ands.org.au/anzsrc-for) (Australian and New Zealand Standard Research Classification: Fields of Research)
+* [GRID ontology](http://www.grid.ac/ontology/)
+* [GRID database](https://www.grid.ac/downloads)
+
+## Downloads
 
 | Dataset | Description | Triples | File size | Links |
 | --- | --- | ---: | ---: | --- |
