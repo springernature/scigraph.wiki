@@ -10,7 +10,7 @@ Welcome to the [Springer Nature SciGraph](http://www.springernature.com/scigraph
 
 * [Downloads](#downloads)
 * [Datasets at a Glance](#datasets-at-a-glance)
-* [Datasets Details](#datasets-details)
+* [Classes and Properties](#classes-and-properties)
 
 ## Downloads
 
@@ -44,7 +44,7 @@ Note that this version does not currently include mappings to external models. S
 
 ### Articles
 
-This dataset provides bibliographic metadata for the complete set of Springer Nature journal articles for the past five years (2012-1016). Included also are abstracts, information about authors and affiliations (as strings). Within this dataset there are links to the Scigraph subjects dataset (see below) and to [ANZSRC Field of Research](http://www.abs.gov.au/ausstats/abs@.nsf/0/4AE1B46AE2048A28CA25741800044242?opendocument) codes. Furthermore in some cases affiliation strings have been disambiguated with [GRID](https://www.grid.ac/) identifiers.
+This dataset provides bibliographic metadata for the complete set of Springer Nature journal articles for the past five years (2012-1016). Included also are abstracts, information about authors and affiliations (as strings). Within this dataset there are links to the SciGraph subjects dataset (see below) and to [ANZSRC Field of Research](http://www.abs.gov.au/ausstats/abs@.nsf/0/4AE1B46AE2048A28CA25741800044242?opendocument) codes. Furthermore in some cases affiliation strings have been disambiguated with [GRID](https://www.grid.ac/) identifiers.
 
 ### Grants
 
@@ -58,8 +58,7 @@ This dataset provides metadata about the complete set of Springer Nature journal
 
 This dataset provides our custom-built categorization of scholarly subject areas. It includes subject terms of varying levels of specificity such as _Biological sciences_ (top level), _Cancer_ (level 2), or _B-2 cells_ (level 7). In total there are more than 2500 subject terms, organized into a polyhierarchical tree using the [SKOS](https://www.w3.org/2004/02/skos/) vocabulary. Note that in this release only articles published on nature.com are indexed with these subjects.
 
-## Datasets Details
-
+## Classes and Properties
 
 <a name="Top">
 Models for the main classes in the datasets are described below.
