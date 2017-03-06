@@ -34,7 +34,7 @@ Files are compressed using [bzip2](http://www.bzip.org/).
 
 ## Datasets at a Glance
 
-![scigraph-public-release-2017-02-15](images/scigraph-public-release-2017-02-15-latest.png)
+![scigraph-public-release-2017-02-15](wiki/images/scigraph-public-release-2017-02-15-latest.png)
 
 ### Ontologies
 
