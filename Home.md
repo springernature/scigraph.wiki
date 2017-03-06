@@ -2,6 +2,8 @@
 
 ![SpringerNature SciGraph](./wiki/images/SpringerNature.png)
 
-This wiki contains information about the public data releases for [Springer Nature SciGraph](http://www.springernature.com/scigraph).
+# SciGraph Dataset Downloads
+
+Welcome to the [Springer Nature SciGraph](http://www.springernature.com/scigraph) project. On this page you can find information about the February 2017 data release.
 
 * [Data Release: 15 February 2017](./Data-Release:-15-February-2017)
