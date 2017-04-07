@@ -41,7 +41,7 @@ Files are compressed using [bzip2](http://www.bzip.org/).
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.
 
-## Models and Mappings 
+### Models and Mappings 
 
 You can also access the [models](https://github.com/springernature/scigraph/tree/master/models) and [mappings](https://github.com/springernature/scigraph/tree/master/mappings) to external vocabularies in the project source code.  
 
