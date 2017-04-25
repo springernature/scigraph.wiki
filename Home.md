@@ -12,6 +12,7 @@ Welcome to the [Springer Nature SciGraph](http://www.springernature.com/scigraph
 * [Downloads](#downloads)
 * [Datasets at a Glance](#datasets-at-a-glance)
 * [Classes and Properties](#classes-and-properties)
+* [Further Info](#further-info)
 
 ## Getting Started
 
@@ -282,4 +283,11 @@ Models for the main classes in the datasets are described below.
 | . |  | 	 |  |
 | _**Note**_	 | | | |
 | Note | skos:note | 		xsd:string	 | "..." |
+
+## Further Info
+
+This section contains links to tutorials, learning materials and other resources related to SciGraph. 
+
+* The [mappings](https://github.com/springernature/scigraph/tree/master/mappings) folder contains an initial set of semantic links to other ontologies and datasets. We are continuously improving it, but feel free to submit a pull request if you think you could help!
+* The blog post [Exploring SciGraph data using JSON-LD, Elastic Search and Kibana](http://www.michelepasin.org/blog/2017/04/06/exploring-scigraph-data-using-elastic-search-and-kibana/) provides a step by step tutorial on how to download these datasets and start interrogating them. 
 
