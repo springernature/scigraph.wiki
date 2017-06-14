@@ -166,7 +166,8 @@ Models for the main classes in the datasets are described below.
 
 ---
 
-### <a name="Grant"></a>Class: Grant
+<a name="Grant"></a>
+### Class: Grant
 
 | Field | 	Property | 	Datatype | Example | 
 | --- | --- | --- | --- |
@@ -201,7 +202,8 @@ Models for the main classes in the datasets are described below.
 
 ---
 
-### <a name="Journal"></a>Class: Journal
+<a name="Journal"></a>
+### Class: Journal
 
 | Field | 	Property | 	Datatype | Example |
 | --- | --- | --- | --- |
@@ -226,7 +228,8 @@ Models for the main classes in the datasets are described below.
 
 ---
 
-### <a name="JournalBrand"></a>Class: JournalBrand
+<a name="JournalBrand"></a>
+### Class: JournalBrand
 
 | Field | 	Property | 	Datatype | Example |
 | --- | --- | --- | --- |
@@ -258,7 +261,8 @@ Models for the main classes in the datasets are described below.
 
 ---
 
-### <a name="Subject"></a>Class: Subject
+<a name="Subject"></a>
+### Class: Subject
 
 | Field | 	Property* | 	Datatype | Example | 
 | --- | --- | --- | --- |
