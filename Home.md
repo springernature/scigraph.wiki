@@ -87,7 +87,8 @@ Models for the main classes in the datasets are described below.
 
 ---
 
-### <a name="Affiliation"></a>Class: Affiliation
+<a name="Affiliation"></a>
+### Class: Affiliation
 
 | Field | 	Property | 	Datatype | Example |
 | --- | --- | --- | --- |
