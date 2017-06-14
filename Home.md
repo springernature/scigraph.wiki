@@ -104,7 +104,8 @@ Models for the main classes in the datasets are described below.
 
 ---
 
-### <a name="Article"></a>Class: Article
+<a name="Article"></a>
+### Class: Article
 
 | Field | 	Property | 	Datatype | Example |
 | --- | --- | --- | --- |
@@ -142,7 +143,8 @@ Models for the main classes in the datasets are described below.
 
 ---
 
-### <a name="Contribution"></a>Class: Contribution
+<a name="Contribution"></a>
+### Class: Contribution
 
 | Field | 	Property | 	Datatype | Example |
 | --- | --- | --- | --- |
