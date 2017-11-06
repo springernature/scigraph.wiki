@@ -2,9 +2,7 @@
 
 ![SpringerNature SciGraph](../wiki/images/SpringerNature.png)
 
-# SciGraph Dataset Downloads
-
-Welcome to the [Springer Nature SciGraph](http://www.springernature.com/scigraph) project. On this page you can find information about the February 2017 data release.
+On this page you can find information about the February 2017 data release.
 
 ## Table of Contents
 
