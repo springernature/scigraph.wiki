@@ -1,6 +1,6 @@
 ![graph-image](http://static.springer.com/spcom/sites/sgw/images/logo-springernature.svg)
 
-![SpringerNature SciGraph](./wiki/images/SpringerNature.png)
+![SpringerNature SciGraph](../wiki/images/SpringerNature.png)
 
 # SciGraph Dataset Downloads
 
@@ -48,7 +48,7 @@ You can also access the [models](https://github.com/springernature/scigraph/tree
 
 ## Datasets at a Glance
 
-![scigraph-public-release-2017-02-15](wiki/images/scigraph-public-release-2017-02-15-latest.png)
+![scigraph-public-release-2017-02-15](../wiki/images/scigraph-public-release-2017-02-15-latest.png)
 
 ### Ontologies
 
