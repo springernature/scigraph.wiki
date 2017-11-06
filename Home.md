@@ -1,6 +1,6 @@
 ![graph-image](http://static.springer.com/spcom/sites/sgw/images/logo-springernature.svg)
 
-![SpringerNature SciGraph](../wiki/images/SpringerNature.png)
+![SpringerNature SciGraph](https://github.com/springernature/scigraph/wiki/images/SpringerNature.png)
 
 # SciGraph Datasets
 
