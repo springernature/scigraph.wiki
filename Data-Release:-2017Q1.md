@@ -21,18 +21,18 @@ The [Downloads](#downloads) section contains a number of [N-Triples](https://en.
 
 ## Downloads
 
-| Dataset | Description | Things* | Triples | File size | Links |
+| Dataset | Description | Things* | Triples | File size |
 | --- | --- |  ---: | ---: | ---: | --- |
-| Ontologies |  | 42 | 1,401 | 12K (245K) | [.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-ontologies.2017-02-15.nt.bz2) \| [.md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-ontologies.2017-02-15.nt.bz2.md5) | 
-| Articles | 2016 | 351,018 | 34,511,256 | 828M (7.1G) | [.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2016-articles.2017-02-15.nt.bz2) \| [.md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2016-articles.2017-02-15.nt.bz2.md5) |
-|  | 2015 | 335,276 | 32,147,098 | 766M (6.6G) | [.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2015-articles.2017-02-15.nt.bz2) \| [.md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2015-articles.2017-02-15.nt.bz2.md5) |
-|  | 2014 | 354,006 | 31,660,946 | 758M (6.5G) | [.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2014-articles.2017-02-15.nt.bz2) \| [.md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2014-articles.2017-02-15.nt.bz2.md5) |
-|  | 2013 | 499,717 | 29,157,570 | 688M (6.0G) | [.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2013-articles.2017-02-15.nt.bz2) \| [.md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2013-articles.2017-02-15.nt.bz2.md5) |
-|  | 2012 | 305,431 | 26,399,143 | 636M (5.5G) | [.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2012-articles.2017-02-15.nt.bz2) \| [.md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-2012-articles.2017-02-15.nt.bz2.md5) |
-| Grants |  | 51,811 | 1,021,970 | 48M (342M) | [.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-grants.2017-02-15.nt.bz2) \| [.md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-grants.2017-02-15.nt.bz2.md5) |
-| Journals | | 4,721 | 94,693 | 2.0M (18M) | [.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-journals.2017-02-15.nt.bz2) \| [.md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-journals.2017-02-15.nt.bz2.md5) |
-| Subjects | | 2,750 | 37,777 | 420K (6.4M) | [.nt.bz2](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-subjects.2017-02-15.nt.bz2) \| [.md5](http://s3-service-broker-live-afe45d64-24d0-4a96-b6a8-23b79e885eb7.s3-website.eu-central-1.amazonaws.com/2017-02-15/springernature-scigraph-subjects.2017-02-15.nt.bz2.md5) |
-| _Total_ | | 1,904,772 | 155,031,854 | 3.7G (32G) | |
+| Ontologies |  | 42 | 1,401 | 12K (245K)  | 
+| Articles | 2016 | 351,018 | 34,511,256 | 828M (7.1G) |
+|  | 2015 | 335,276 | 32,147,098 | 766M (6.6G)  |
+|  | 2014 | 354,006 | 31,660,946 | 758M (6.5G)  |
+|  | 2013 | 499,717 | 29,157,570 | 688M (6.0G) |
+|  | 2012 | 305,431 | 26,399,143 | 636M (5.5G)  |
+| Grants |  | 51,811 | 1,021,970 | 48M (342M) |
+| Journals | | 4,721 | 94,693 | 2.0M (18M) |
+| Subjects | | 2,750 | 37,777 | 420K (6.4M)  |
+| _Total_ | | 1,904,772 | 155,031,854 | 3.7G (32G) |
 
 \* Things refers to the primary type for each dataset.
 
