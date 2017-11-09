@@ -21,8 +21,8 @@ The [Downloads](#downloads) section contains a number of [N-Triples](https://en.
 
 ## Downloads
 
-| Dataset | Description | Things* | Triples | File size |
-| --- | --- |  ---: | ---: | ---: | --- |
+| Dataset | Description | Things* | Triples | File size | 
+| --- | --- |  ---: | ---: | ---: |
 | Ontologies |  | 42 | 1,401 | 12K (245K)  | 
 | Articles | 2016 | 351,018 | 34,511,256 | 828M (7.1G) |
 |  | 2015 | 335,276 | 32,147,098 | 766M (6.6G)  |
