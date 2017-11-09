@@ -2,7 +2,7 @@
 
 ![SpringerNature SciGraph](../wiki/images/SpringerNature.png)
 
-On this page you can find information about the February 2017 data release.
+On this page you can find information about the February 2017 data release, now **deprecated**. For more recent releases please see [the SciGraph explorer](http://scigraph.springernature.com/explorer/downloads/).
 
 ## Table of Contents
 
